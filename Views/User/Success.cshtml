@@ -1,0 +1,20 @@
+﻿<!-- Expects the UserModel data from the Controller -->
+@model MyMvcApp.Models.UserModel
+
+@{
+    ViewData["Title"] = "Success";
+}
+
+<h2>Form Submitted Successfully!</h2>
+
+<div>
+    <h4>Submitted User Details:</h4>
+    <hr />
+   
+    <p><strong>First Name:</strong> @Model.FirstName</p>
+    <p><strong>Last Name:</strong> @Model.LastName</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+</div>
+
+<!-- A link to go back and do it again -->
+<a asp-controller="User" asp-action="Create">Create Another User</a>
