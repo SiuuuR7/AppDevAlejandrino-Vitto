@@ -25,6 +25,16 @@
         <input asp-for="Email" type="email" />
     </div>
 
+    <div>
+        <label asp-for="Age">Age:</label>
+        <input asp-for="Age" type="number" />
+    </div>
+
+    <div>
+        <label asp-for="Address">Address:</label>
+        <input asp-for="Address" />
+    </div>
+
     <!-- Clicking this triggers the [HttpPost] method in the controller -->
     <button type="submit">Submit Form</button>
 </form>
