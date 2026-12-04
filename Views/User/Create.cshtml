@@ -1,0 +1,40 @@
+﻿<!-- Tells this page that it is expecting a UserModel -->
+@model MyMvcApp.Models.UserModel
+
+@{
+    ViewData["Title"] = "Create User";
+}
+
+<h2>Create User</h2>
+
+<!-- method="post" sends the data securely. asp-controller/action tell it where to send it -->
+<form asp-controller="User" asp-action="Create" method="post">
+    <div>
+        <label asp-for="FirstName">First Name:</label>
+        <!-- asp-for="FirstName" automatically creates the input box and links it to the model -->
+        <input asp-for="FirstName" />
+    </div>
+
+    <div>
+        <label asp-for="LastName">Last Name:</label>
+        <input asp-for="LastName" />
+    </div>
+
+    <div>
+        <label asp-for="Email">Email:</label>
+        <input asp-for="Email" type="email" />
+    </div>
+
+    <div>
+        <label asp-for="Age">Age:</label>
+        <input asp-for="Age" type="number" />
+    </div>
+
+    <div>
+        <label asp-for="Address">Address:</label>
+        <input asp-for="Address" />
+    </div>
+
+    <!-- Clicking this triggers the [HttpPost] method in the controller -->
+    <button type="submit">Submit Form</button>
+</form>

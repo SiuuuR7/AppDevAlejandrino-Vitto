@@ -10,6 +10,8 @@ namespace MyMvcApp.Models
         public string LastName { get; set; } = string.Empty;
         [Required]
         public string Email { get; set; } = string.Empty;
+        public int Age { get; set; }
+        public string Address { get; set; } = string.Empty;
         [Required]
         public string Course { get; set; } = string.Empty;
     }
